@@ -1,0 +1,12 @@
+[tools]
+python = "3.12"
+ruff = { source = "pipx", version = "latest" }
+uv = { source = "pipx", version = "latest" }
+
+[env]
+VIRTUAL_ENV = ".venv"
+PATH = ".venv/bin:${PATH}"
+
+[tasks]
+format = "ruff format"
+init = "uv sync"
